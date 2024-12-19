@@ -6,7 +6,7 @@
 RuneScript es un editor de código open source que integra múltiples herramientas de desarrollo, incluyendo asistencia de IA, soporte Web3, integración Git, y más. Está diseñado para ser una solución todo en uno para desarrolladores.
 
 ### ¿Es realmente gratuito?
-Sí, RuneScript es 100% gratuito y open source bajo licencia MIT. No hay características premium ni funcionalidades bloqueadas.
+Sí, RuneScript es 100% gratuito y open source bajo licencia GPL-2.0. No hay características premium ni funcionalidades bloqueadas.
 
 ### ¿Qué sistemas operativos soporta?
 RuneScript funciona en:
